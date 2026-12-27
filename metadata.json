@@ -1,0 +1,6 @@
+{
+  "name": "مواقيتي — مواقيت الصلاة والأذان",
+  "description": "تطبيق وويدجيت إسلامي أنيق لمواقيت الصلاة وصلاة الضحى والأذان التلقائي مع تدرج ألوان السماء وساعات عقارب ورقمية وتنبيهات صوتية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
